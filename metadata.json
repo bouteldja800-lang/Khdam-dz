@@ -1,0 +1,5 @@
+{
+  "name": "Khdam DZ",
+  "description": "A high-end, secure, and hyper-local marketplace connecting skilled Algerian tradespeople with clients.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
